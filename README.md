@@ -1,6 +1,6 @@
 ### Olá, eu sou o Jean Ortiz 👋
 
-Estudante do 5º semestre de **Análise e Desenvolvimento de Sistemas (ADS)** na **FATEC Sorocaba** e **estagiário de TI na Prefeitura de Sorocaba**. 
+Estudante do 6º semestre de **Análise e Desenvolvimento de Sistemas (ADS)** na **FATEC Sorocaba** e **estagiário de TI na Prefeitura de Sorocaba**. 
 
 Meu foco principal é o desenvolvimento back-end com **Java** e **SQL**, construindo uma base sólida em lógica de programação, engenharia de software e bancos de dados relacionais. Busco evoluir continuamente para atuar como **Desenvolvedor Júnior**, com forte interesse também nas áreas de **QA** e **Cibersegurança**.
 
